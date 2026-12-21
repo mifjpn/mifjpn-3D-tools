@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "tier3d_wooden",
+    "metalness_emissive_roughness": "tier3d_wooden_mer",
+    "normal": "tier3d_wooden_normal"
+  }
+}

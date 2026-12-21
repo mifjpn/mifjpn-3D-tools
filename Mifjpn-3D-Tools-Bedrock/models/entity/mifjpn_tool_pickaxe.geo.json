@@ -1,0 +1,153 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.mifjpn.tool_pickaxe",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root_item",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "binding": "q.item_slot_to_bone_name(c.item_slot)"
+        },
+        {
+          "name": "haft",
+          "parent": "root_item",
+          "pivot": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.7,
+                0.0,
+                -0.7
+              ],
+              "size": [
+                1.4,
+                14.8,
+                1.4
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            },
+            {
+              "origin": [
+                -0.8,
+                1.6,
+                -0.8
+              ],
+              "size": [
+                1.6,
+                4.2,
+                1.6
+              ],
+              "uv": [
+                32,
+                32
+              ]
+            },
+            {
+              "origin": [
+                -1.15,
+                12.2,
+                -1.15
+              ],
+              "size": [
+                2.3,
+                2.4,
+                2.3
+              ],
+              "uv": [
+                32,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "pick_left",
+          "parent": "root_item",
+          "pivot": [
+            -1.0,
+            13.4,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.6,
+                12.6,
+                -0.85
+              ],
+              "size": [
+                5.8,
+                1.6,
+                1.7
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            14.5
+          ]
+        },
+        {
+          "name": "pick_right",
+          "parent": "root_item",
+          "pivot": [
+            1.0,
+            13.4,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0.8,
+                12.6,
+                -0.85
+              ],
+              "size": [
+                5.8,
+                1.6,
+                1.7
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -14.5
+          ]
+        }
+      ]
+    }
+  ]
+}

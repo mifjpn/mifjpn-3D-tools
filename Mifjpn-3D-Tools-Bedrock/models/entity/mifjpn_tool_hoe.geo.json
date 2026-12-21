@@ -1,0 +1,121 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.mifjpn.tool_hoe",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root_item",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "binding": "q.item_slot_to_bone_name(c.item_slot)"
+        },
+        {
+          "name": "haft",
+          "parent": "root_item",
+          "pivot": [
+            0.0,
+            6.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.68,
+                0.0,
+                -0.68
+              ],
+              "size": [
+                1.36,
+                14.8,
+                1.36
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            },
+            {
+              "origin": [
+                -0.8,
+                1.6,
+                -0.8
+              ],
+              "size": [
+                1.6,
+                4.0,
+                1.6
+              ],
+              "uv": [
+                32,
+                32
+              ]
+            },
+            {
+              "origin": [
+                -1.05,
+                12.4,
+                -1.05
+              ],
+              "size": [
+                2.1,
+                2.1,
+                2.1
+              ],
+              "uv": [
+                32,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "hoe_tine",
+          "parent": "root_item",
+          "pivot": [
+            -1.0,
+            13.5,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.8,
+                12.7,
+                -0.75
+              ],
+              "size": [
+                5.0,
+                1.5,
+                1.5
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            12.0
+          ]
+        }
+      ]
+    }
+  ]
+}

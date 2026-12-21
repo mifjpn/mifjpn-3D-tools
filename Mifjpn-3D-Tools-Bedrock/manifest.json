@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn 3D Tools & Weapons PBR (Bedrock)",
+    "description": "47 Native 3D Attachable Tools & Weapons (incl. 26.x Copper & Spears, Mace, Trident) + 128x Forged PBR for Bedrock 26.0+",
+    "uuid": "b98a4a6d-8ed1-5cac-a120-f20b66197019",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "ee93ab58-c7b8-5e7e-8653-9b004f4baf4d",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

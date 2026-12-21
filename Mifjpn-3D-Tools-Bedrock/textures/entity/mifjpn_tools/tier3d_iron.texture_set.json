@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "tier3d_iron",
+    "metalness_emissive_roughness": "tier3d_iron_mer",
+    "normal": "tier3d_iron_normal"
+  }
+}
