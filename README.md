@@ -8,8 +8,6 @@
 
 Procedural **47-Item 3D Attachable Arsenal & 128x128 Forged Metal / Crystal PBR Tool Overlay (`Mifjpn-3D-Tools-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部アセットを一切使用せず、**26.x の銅（Copper）ティアおよび槍（Spear）・メイス（Mace）・トライデントを含む全47種の統合版ネイティブ 3D Attachable 手持ちジオメトリ**と、128x128 鍛造金属・結晶・木目 PBR アイテムテクスチャ一式（`_normal` / `_mer`）を `NumPy` + `Pillow` から完全自動合成する立体ツール＆武器 PBR パック（MITライセンス）です。*(弓＆矢は [`Mifjpn-Bow-Arrow-betrock`](https://github.com/mifjpn/Mifjpn-Bow-Arrow-betrock) と競合しないよう分離設計されています)*
-
 ---
 
 ## Key Features / 技術仕様
@@ -28,9 +26,6 @@ Procedural **47-Item 3D Attachable Arsenal & 128x128 Forged Metal / Crystal PBR 
 | :--- | :--- |
 | **`Mifjpn-3D-Tools-Bedrock.mcpack`** | Compiled Bedrock 26.0+ 47-tool 3D attachable & 128x PBR overlay |
 | `Mifjpn-3D-Tools-Bedrock/` | Unpacked 11 3D `.geo.json` profiles, 47 attachables, PBR textures & `pack_icon.png` |
-| `tools_solver.py` | Noise perturbation, segment SDF & DirectX (`-Y`) normal/MER serializer |
-| `tools_assets.py` | 7-tier + 5-special 3D `.geo.json` / attachable builder, 3D UV atlases & 47 128x PBR items |
-| `build_tools_bedrock.py` | Clean build & `.mcpack` packager |
 
 ---
 
